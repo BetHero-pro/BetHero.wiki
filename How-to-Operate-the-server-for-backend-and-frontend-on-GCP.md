@@ -1,4 +1,4 @@
-#Steps to turn on and set the servers for usage
+# Steps to turn on and set the servers for usage
 
 ## Step1: 
 - Go to the Compute Engine -> VM Instances
