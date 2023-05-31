@@ -1,4 +1,4 @@
-# Steps to turn on and set the servers for usage
+# 5 easy steps to turn on and set the servers for usage
 
 ## Step1: 
 - Go to the Compute Engine -> VM Instances
@@ -11,6 +11,9 @@
 
 ## Step4:
 -  Once connected, write this command: **pm2 start betheroBackend/index.js**
+
+## Step5:
+- That's it! Hope you enjoy your testing ;)
                                              
            
       
