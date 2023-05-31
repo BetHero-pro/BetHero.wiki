@@ -1,11 +1,17 @@
-# Step1: Go to the Compute Engine -> VM Instances
+#Steps to turn on and set the servers for usage
 
-# Step2: Click on the three dots icon and choose start option
+## Step1: 
+- Go to the Compute Engine -> VM Instances
 
-# Step3: Now SSH into the backend server
+## Step2: 
+- Click on the three dots icon and choose start option
 
-# Step4: Once connected, write these **2 commands**: 1. cd betheroBackend/
-                                                     2. pm2 start index.js
+## Step3:
+- Now SSH into the backend server
+
+## Step4:
+-  Once connected, write these **2 commands**: 1. cd betheroBackend/
+                                               2. pm2 start index.js
            
       
 
