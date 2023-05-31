@@ -24,3 +24,4 @@ Explain how to use the BetHero frontend once it's up and running. Provide instru
 ## Contributing
 Encourage developers to contribute to the BetHero project. Provide guidelines on how to contribute to the frontend part specifically. Include information on how to set up a development environment, guidelines for code style and formatting, and instructions on how to submit pull requests.
 
+
