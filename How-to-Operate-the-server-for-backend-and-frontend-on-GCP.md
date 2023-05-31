@@ -10,7 +10,7 @@
 - Now SSH into the backend server
 
 ## Step4:
--  Once connected, write these **2 commands**: 1. cd betheroBackend/
+-  Once connected, write these **2 commands**: 1. cd betheroBackend/<br />
                                                2. pm2 start index.js
            
       
