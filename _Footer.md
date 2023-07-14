@@ -1,5 +1,5 @@
 # BetHero Frontend Documentation
-- BetHero is a project built using React and hosted on Vercel. This documentation will provide an overview of the frontend architecture, installation 
+- BetHero is a project built using React and hosted on GCP. This documentation will provide an overview of the frontend architecture, installation 
   instructions, and information on how to contribute to the project.
 
 # Table of Contents
@@ -16,12 +16,21 @@ Provide a brief introduction to the BetHero project and its purpose. Explain the
 Describe the high-level architecture of the frontend, including the technologies used and their purpose. You can mention React, Vercel, and any other relevant libraries or tools. Provide an overview of how the different components interact with each other and how the frontend communicates with the backend (if applicable).
 
 ## Installation
-Include instructions on how to set up the project locally. This should include steps to install dependencies, configure environment variables (if necessary), and run the project. Provide any additional information that might be helpful for a developer who wants to work on the frontend part.
+git clone https://github.com/BetHero-pro/BetHero.git
+npm install 
 
 ## Usage
-Explain how to use the BetHero frontend once it's up and running. Provide instructions on how to navigate through the application, interact with different components, and perform common tasks. Include screenshots or code snippets if they can help illustrate the usage instructions.
+cd src
+npm start
 
 ## Contributing
-Encourage developers to contribute to the BetHero project. Provide guidelines on how to contribute to the frontend part specifically. Include information on how to set up a development environment, guidelines for code style and formatting, and instructions on how to submit pull requests.
+Calling All Developers! Join the BetHero Project and Make a Difference!
+
+Dear Developers,
+
+We invite you to embark on an exciting journey with the BetHero project, where your contributions can shape the future of this platform. This is your chance to leave your mark on an innovative platform that is revolutionizing the industry and redefining user experiences.
+
+Can't wait to build along in our discord server
+See you on the other side ;) ~ Anonymous
 
 
