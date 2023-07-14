@@ -2,25 +2,13 @@
 - BetHero is a project built using React and hosted on GCP. This documentation will provide an overview of the frontend architecture, installation 
   instructions, and information on how to contribute to the project.
 
-# Table of Contents
-[Introduction](https://chat.openai.com/?model=text-davinci-002-render-sha#introduction)
-[Architecture](https://chat.openai.com/?model=text-davinci-002-render-sha#architecture)
-[Installation](https://chat.openai.com/?model=text-davinci-002-render-sha#installation)
-[Usage](https://chat.openai.com/?model=text-davinci-002-render-sha#usage)
-[Contributing](https://chat.openai.com/?model=text-davinci-002-render-sha#contributing)
-[License](https://chat.openai.com/?model=text-davinci-002-render-sha#license)
-Introduction
-Provide a brief introduction to the BetHero project and its purpose. Explain the core functionality of the frontend part and its importance within the overall project.
-
-## Architecture
-Describe the high-level architecture of the frontend, including the technologies used and their purpose. You can mention React, Vercel, and any other relevant libraries or tools. Provide an overview of how the different components interact with each other and how the frontend communicates with the backend (if applicable).
 
 ## Installation
-git clone https://github.com/BetHero-pro/BetHero.git
+git clone https://github.com/BetHero-pro/BetHero.git <br />
 npm install 
 
 ## Usage
-cd src
+cd src <br />
 npm start
 
 ## Contributing
