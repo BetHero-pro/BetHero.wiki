@@ -12,6 +12,7 @@ cd src <br />
 npm start
 
 ## How Lead Devs deploy?
+change paths in nginx config
 npm run build <br />
 sudo systemctl restart nginx
 
