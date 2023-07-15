@@ -11,6 +11,11 @@ npm install
 cd src <br />
 npm start
 
+## How Lead Devs deploy?
+git pull <br />
+npm run build
+
+
 ## Contributing
 Calling All Developers! Join the BetHero Project and Make a Difference!
 
