@@ -12,8 +12,9 @@ cd src <br />
 npm start
 
 ## How Lead Devs deploy?
-git pull <br />
 npm run build
+sudo systemctl restart nginx
+
 
 
 ## Contributing
